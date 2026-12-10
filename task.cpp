@@ -138,7 +138,10 @@ void validateValues(const Values& values) {
         throw InvalidValueOfStartEndError(
             "Error! Variable `start` must not be greater than `end`.");
 
-    if (values.step <= 0)
+    // Good code
+    // if (values.step <= 0)
+    // Bad code
+    if (values.step < 0)
         throw InvalidValueOfStepError("Error! Variable `step` must be greater than 0.");
 }
 
